@@ -46,6 +46,12 @@ npx expo start
 
 Abra o app Expo Go no seu celular e escaneie o QR Code exibido no terminal ou na página aberta.
 
+## 📸 Prévia
+
+<img src="./assets/Image-App-Lamborghini.png" width="300" alt="Tela inicial do app"/>
+
+---
+
 ✨ Funcionalidades
 
 Integração com API para exibir dados dos veículos.
